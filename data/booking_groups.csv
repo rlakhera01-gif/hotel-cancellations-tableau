@@ -1,0 +1,52 @@
+hotel,segment,lead_time,bookings,canceled
+City Hotel,Aviation,0-7,191,39
+City Hotel,Aviation,8-30,46,13
+City Hotel,Complementary,0-7,410,48
+City Hotel,Complementary,31-90,38,6
+City Hotel,Complementary,8-30,82,10
+City Hotel,Complementary,91+,12,0
+City Hotel,Corporate,0-7,1386,138
+City Hotel,Corporate,31-90,488,196
+City Hotel,Corporate,8-30,849,139
+City Hotel,Corporate,91+,263,168
+City Hotel,Direct,0-7,2291,248
+City Hotel,Direct,31-90,1231,274
+City Hotel,Direct,8-30,1200,250
+City Hotel,Direct,91+,1371,284
+City Hotel,Groups,0-7,387,75
+City Hotel,Groups,31-90,2985,1643
+City Hotel,Groups,8-30,1027,406
+City Hotel,Groups,91+,9576,7499
+City Hotel,Offline TA/TO,0-7,1160,189
+City Hotel,Offline TA/TO,31-90,4285,1512
+City Hotel,Offline TA/TO,8-30,1670,418
+City Hotel,Offline TA/TO,91+,9632,5054
+City Hotel,Online TA,0-7,4981,580
+City Hotel,Online TA,31-90,11770,4669
+City Hotel,Online TA,8-30,7680,2644
+City Hotel,Online TA,91+,14317,6598
+City Hotel,Undefined,0-7,2,2
+Resort Hotel,Complementary,0-7,100,10
+Resort Hotel,Complementary,31-90,28,8
+Resort Hotel,Complementary,8-30,63,11
+Resort Hotel,Complementary,91+,10,4
+Resort Hotel,Corporate,0-7,1356,101
+Resort Hotel,Corporate,31-90,391,148
+Resort Hotel,Corporate,8-30,515,97
+Resort Hotel,Corporate,91+,47,5
+Resort Hotel,Direct,0-7,2967,171
+Resort Hotel,Direct,31-90,1144,217
+Resort Hotel,Direct,8-30,1099,197
+Resort Hotel,Direct,91+,1303,293
+Resort Hotel,Groups,0-7,293,41
+Resort Hotel,Groups,31-90,965,423
+Resort Hotel,Groups,8-30,530,129
+Resort Hotel,Groups,91+,4048,1881
+Resort Hotel,Offline TA/TO,0-7,859,45
+Resort Hotel,Offline TA/TO,31-90,1541,191
+Resort Hotel,Offline TA/TO,8-30,951,114
+Resort Hotel,Offline TA/TO,91+,4121,788
+Resort Hotel,Online TA,0-7,3363,215
+Resort Hotel,Online TA,31-90,4687,1854
+Resort Hotel,Online TA,8-30,3248,855
+Resort Hotel,Online TA,91+,6431,3324
